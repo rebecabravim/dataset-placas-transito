@@ -110,9 +110,9 @@ if __name__ == "__main__":
     # PASTA_RAIZ = "trab-jairo-parte-2" 
 
     splits = {
-        "train": os.path.join( "train\Treino"),
-        "val": os.path.join("val\Validacao"),
-        "test": os.path.join("test\Testes")
+        "train": os.path.join( "train"),
+        "val": os.path.join("val"),
+        "test": os.path.join("test")
     }
 
     ARQUIVO_RELATORIO = "relatorio_verificacao_dataset.txt"

@@ -11,6 +11,11 @@ O dataset original está dividido em três conjuntos: `train`, `valid` e `test`.
 A estrutura geral do projeto é:
 
 ```text
+projeto/
+├── placas-organizadas/
+├── test/
+├── train/
+└── val/
 
 ```
 
@@ -23,3 +28,8 @@ As pastas `train`, `valid` e `test` correspondem ao dataset original:
 A pasta `placas_organizadas` é uma estrutura derivada do dataset original. Ela é utilizada para organizar as imagens de acordo com as classes encontradas nas anotações.
 
 A reorganização não substitui nem modifica o dataset original. As imagens são copiadas para as respectivas pastas de classe.
+
+## Labels
+Os arquivos labels possuem as anotações das imagens no formato YOLO, identificando as classes das placas de trânsito e suas respectivas coordenadas e dimensões nas imagens.
+
+O arquivo guia-labels-utilizadas apresenta a correspondência entre os identificadores numéricos das 14 classes e os nomes das placas de trânsito utilizadas no dataset.

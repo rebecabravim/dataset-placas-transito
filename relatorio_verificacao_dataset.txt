@@ -1,31 +1,31 @@
-=== VERIFICAÇÃO DE DATASET ===
+=== RELATÓRIO DE VERIFICAÇÃO DE DATASET (PASTAS MISTURADAS) ===
 
---- TREINO ---
-Total de Imagens:  1260
-Total de Labels:   1260
-Imagens sem label: 1
-Labels sem imagem: 1
+--- SPLIT: TRAIN ---
+Caminho da pasta:  D:\faculdade\8_periodo\Placas de Transito.v2i.darknet\train\Treino
+Total de Imagens:  1259
+Total de Labels:   1259
+Imagens sem label: 0
+Labels sem imagem: 0
 
-  [!] Imagens sem label:
-      - A-18_Lombada (183).jpg
+  [OK] Todas as imagens possuem label.
+  [OK] Todos os labels possuem imagem.
 
-  [!] Labels sem imagem:
-      - A-18_Lombada (18).txt
-      
---- VALIDACAO ---
-Total de Imagens:  70
-Total de Labels:   70
-Imagens sem label: 1
-Labels sem imagem: 1
+==================================================
 
-  [!] Imagens sem label:
-      - Screenshot_219_jpg.rf.f61e1d842e27ec265a2222d29688d711.jpg
+--- SPLIT: VAL ---
+Caminho da pasta:  D:\faculdade\8_periodo\Placas de Transito.v2i.darknet\val\Validacao
+Total de Imagens:  71
+Total de Labels:   71
+Imagens sem label: 0
+Labels sem imagem: 0
 
-  [!] Labels sem imagem:
-      - Screenshot_390_jpg.rf.be159ccae615700eb82bc28f492ceb05.txt
+  [OK] Todas as imagens possuem label.
+  [OK] Todos os labels possuem imagem.
 
+==================================================
 
---- TESTES ---
+--- SPLIT: TEST ---
+Caminho da pasta:  D:\faculdade\8_periodo\Placas de Transito.v2i.darknet\test\Testes
 Total de Imagens:  70
 Total de Labels:   70
 Imagens sem label: 0
@@ -34,3 +34,4 @@ Labels sem imagem: 0
   [OK] Todas as imagens possuem label.
   [OK] Todos os labels possuem imagem.
 
+==================================================
