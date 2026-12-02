@@ -1,6 +1,6 @@
 # Dataset de Placas de Trânsito
 
-Este repositório contém o dataset de placas de trânsito utilizado no projeto de Visão Computacional para treinamento de um modelo utizando yolo-v9.
+Este repositório contém o dataset de placas de trânsito utilizado no projeto de Visão Computacional para treinamento de modelos de detecção yolov9-m e yolov9-s.
 
 O dataset foi obtido a partir do Roboflow no formato YOLO/Darknet. O dataset original foi reorganizado e precisou ser limpo, para retirada de imagens repetidas ou muito parecidas, e imagens artificiais, a fim de se evitar o overfitting no treinamento do modelo. O dataset foi completado com imagens (prints) tiradas do Google Maps.
 
