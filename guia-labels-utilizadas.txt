@@ -1,17 +1,14 @@
-R-19-_60km-h: 94 arquivos 0 V (faltam 6 arquivos para procurar e rotular)
-A-32b-_Passagem_sinalizada_de_pedestres: 104 arquivos 1 V
-R-24a-_Sentido_unico: 100 arquivos 2 V
-R-6a-_Proibido_estacionar: 129 arquivos 3 V
-R-6c-_Proibido_parar_e_estacionar: 127 arquivos 4 V
-A-18-_Lombada: 100 arquivos 5 V
-A-2b-_Curva_a_direita: 107 arquivos 6 V
-R-1-_Pare: ? arquivos 7 (em andamento)
-R-2-_De_a_preferencia: 63 arquivos 8 
-A-32a-_Transito_de_pedestres: 101 arquivos 9 V
-A-2a-_Curva_a_esquerda: 115 arquivos 10 V
-R-4a-_Proibido_virar_a_esquerda: 35 arquivos 11 V (mais 66 arquivos novos para rotular)
-R-5a-_Proibido_retornar_a_esquerda: 53 arquivos 12
-R-15-_Altura_maxima: 43 arquivos 13
-
-rotular imagens que tem mais de 1 placa:
-"placas organizadas/imagens_com_2_placas_train_somente_das_labels_escolhidas"
+R-19_60km-h
+A-32b_Passagem_sinalizada_de_pedestres
+R-24a_Sentido_unico
+R-6a_Proibido_estacionar
+R-6c_Proibido_parar_e_estacionar
+A-18_Lombada
+A-2b_Curva_a_direita
+R-1_Pare
+R-2_De_a_preferencia
+A-32a_Transito_de_pedestres
+A-2a_Curva_a_esquerda
+R-4a_Proibido_virar_a_esquerda	
+R-5a_Proibido_retornar_a_esquerda
+R-15_Altura_maxima

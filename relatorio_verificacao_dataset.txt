@@ -1,0 +1,36 @@
+=== VERIFICAÇÃO DE DATASET ===
+
+--- TREINO ---
+Total de Imagens:  1260
+Total de Labels:   1260
+Imagens sem label: 1
+Labels sem imagem: 1
+
+  [!] Imagens sem label:
+      - A-18_Lombada (183).jpg
+
+  [!] Labels sem imagem:
+      - A-18_Lombada (18).txt
+      
+--- VALIDACAO ---
+Total de Imagens:  70
+Total de Labels:   70
+Imagens sem label: 1
+Labels sem imagem: 1
+
+  [!] Imagens sem label:
+      - Screenshot_219_jpg.rf.f61e1d842e27ec265a2222d29688d711.jpg
+
+  [!] Labels sem imagem:
+      - Screenshot_390_jpg.rf.be159ccae615700eb82bc28f492ceb05.txt
+
+
+--- TESTES ---
+Total de Imagens:  70
+Total de Labels:   70
+Imagens sem label: 0
+Labels sem imagem: 0
+
+  [OK] Todas as imagens possuem label.
+  [OK] Todos os labels possuem imagem.
+
